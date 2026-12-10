@@ -1,0 +1,254 @@
+{
+  "assets": {
+    "debian.img.gz": {
+      "parts": [
+        {
+          "file": "debian.img.gz.part0000",
+          "sha256": "a1b1e33d9d7ee31098faed58567645f107447d1b6b0b4cce5f440ed1239582ef",
+          "size": 16777216
+        },
+        {
+          "file": "debian.img.gz.part0001",
+          "sha256": "dcce450e2fd476cffb6a1b4a0b27351cd0c4ff293e5603c451e6ad0e5916c13f",
+          "size": 16777216
+        },
+        {
+          "file": "debian.img.gz.part0002",
+          "sha256": "0c492be94c8aaeee25c90b06b0b23af254bb3c1384aa4566b90e7f66b319d63c",
+          "size": 16777216
+        },
+        {
+          "file": "debian.img.gz.part0003",
+          "sha256": "201dec5774c80afc4a3d090e543be65244a7b06b7f002bc0e287679ddc4a0250",
+          "size": 16777216
+        },
+        {
+          "file": "debian.img.gz.part0004",
+          "sha256": "2ded6f4ec3947aa4956b4818e8a5d76a5edb109d60443140b36cbc41869aa080",
+          "size": 16777216
+        },
+        {
+          "file": "debian.img.gz.part0005",
+          "sha256": "eef310d2519c93fa12d70f9e642b05685a1a8cda1b125fa1651d4acae1df1b65",
+          "size": 16777216
+        },
+        {
+          "file": "debian.img.gz.part0006",
+          "sha256": "9e49c0f392c6e028302b237e03d0fd8d47ec61347be772d0dd5f0e22e571afa9",
+          "size": 16777216
+        },
+        {
+          "file": "debian.img.gz.part0007",
+          "sha256": "fd2567179a076f5228ce01087d103f55bacc33d772e106f9c0c285909980ec6f",
+          "size": 16777216
+        },
+        {
+          "file": "debian.img.gz.part0008",
+          "sha256": "7da5a20fd91f3cb3d6f087c9dfde4629937049cdfb2a9d4d19e3d19b816e9b6a",
+          "size": 16777216
+        },
+        {
+          "file": "debian.img.gz.part0009",
+          "sha256": "61a2f28cadf912a26f71f94a90dd9f1d6bb6bff37d2312d2c9a7a12da9139320",
+          "size": 16777216
+        },
+        {
+          "file": "debian.img.gz.part0010",
+          "sha256": "e5365fbf255d1aa534ba1bf289da358167e4d0844b2cbcf5f227924b8464bf3e",
+          "size": 16777216
+        },
+        {
+          "file": "debian.img.gz.part0011",
+          "sha256": "f16b56dfcc37cedd10b90bbac6ac138ef62d970e8473d3f3f352527d106d2db7",
+          "size": 16777216
+        },
+        {
+          "file": "debian.img.gz.part0012",
+          "sha256": "403c0cbe762742c0634fc23725de55531258c86da7682d6d930aed1a1437afa2",
+          "size": 16777216
+        },
+        {
+          "file": "debian.img.gz.part0013",
+          "sha256": "0a945d74bf07af1d9376a4161deab49b15819fc08ac7a176362e9342ad470fb6",
+          "size": 16777216
+        },
+        {
+          "file": "debian.img.gz.part0014",
+          "sha256": "fca784b0daca37ad0cded673bc123be5a7609edc688073751de4084b3858d7de",
+          "size": 16777216
+        },
+        {
+          "file": "debian.img.gz.part0015",
+          "sha256": "25b9de725dd5cd1595a3eabe185ad2c770ef63a90972bf7984028e9de930e7d8",
+          "size": 16777216
+        },
+        {
+          "file": "debian.img.gz.part0016",
+          "sha256": "8534543ddf57a5e06bf0b8bfcadb0ce17ef0fdb50ff9dd67c1db45d21e66cd9f",
+          "size": 16777216
+        },
+        {
+          "file": "debian.img.gz.part0017",
+          "sha256": "fb0e40ad9f691501d238e8900ee7530effa354361bf90e68f822a75f6aaadf26",
+          "size": 16777216
+        },
+        {
+          "file": "debian.img.gz.part0018",
+          "sha256": "b9e6f461e01a6aa455d1b7121565cbc8f0404ec20f9b75108e9c9d183aa03e00",
+          "size": 16777216
+        },
+        {
+          "file": "debian.img.gz.part0019",
+          "sha256": "3fee88e1be5a609d510cb2c44c4f4ddd98426e7c6b13d42e970e98ec2a0500a8",
+          "size": 16777216
+        },
+        {
+          "file": "debian.img.gz.part0020",
+          "sha256": "0cbeee972be5533deb8b2e80da9a9a09fc5b937e0323a48289eea7ad2f52a47b",
+          "size": 16777216
+        },
+        {
+          "file": "debian.img.gz.part0021",
+          "sha256": "359cad7fafd4b92a20aad8cbf9c8ca7656e0d8b923a3048ae999845e683fa7e6",
+          "size": 16777216
+        },
+        {
+          "file": "debian.img.gz.part0022",
+          "sha256": "c1df1a9511187e119da0a0cd1d242455167207308cc0d6e601accfc0445f96fb",
+          "size": 16777216
+        },
+        {
+          "file": "debian.img.gz.part0023",
+          "sha256": "45c199176f2792162273fa5f666f78998b58c02d85f8af5bf9de7a769c907fa0",
+          "size": 16777216
+        },
+        {
+          "file": "debian.img.gz.part0024",
+          "sha256": "034d6d04bfcd187a62adfe1837ceeec9346b14efb8fb92aa28e1bc7ee3cdb837",
+          "size": 16777216
+        },
+        {
+          "file": "debian.img.gz.part0025",
+          "sha256": "81cbf4b67d42dd406eacc26808c4f130a17908f8c9844744bdd07f590f754323",
+          "size": 16777216
+        },
+        {
+          "file": "debian.img.gz.part0026",
+          "sha256": "3ff007272778f92361b08a504482bc1a4c0fbbfa6ee2eba5b6f02520a4e69fdb",
+          "size": 16777216
+        },
+        {
+          "file": "debian.img.gz.part0027",
+          "sha256": "5489bd16e28b19a6eeeed15c54cbc8857b4099c490e2523276159febfe00bd4d",
+          "size": 16777216
+        },
+        {
+          "file": "debian.img.gz.part0028",
+          "sha256": "75cc476b1e38022acfe7050c3a71687b95602a8ff332fbc12ceb2ef67ab6a2f2",
+          "size": 16777216
+        },
+        {
+          "file": "debian.img.gz.part0029",
+          "sha256": "990bfb56af01fe93dd7bbb07271b645a2caa31cd83e71582731dd6e9f98b8c23",
+          "size": 16777216
+        },
+        {
+          "file": "debian.img.gz.part0030",
+          "sha256": "b4398f5fb30bbfeacca0859e847e2fe7d3441a72a04140f6e633f23483971721",
+          "size": 16777216
+        },
+        {
+          "file": "debian.img.gz.part0031",
+          "sha256": "f4fb1b5920843a9e72bbd358790af0b1ad48eab35e15e3986ed4a1cd93198ecf",
+          "size": 16777216
+        },
+        {
+          "file": "debian.img.gz.part0032",
+          "sha256": "ff3b4facdc67cd23b25ffb6a5aaa4dcc2f776de201b8c4995cd56d6cda4228d9",
+          "size": 16777216
+        },
+        {
+          "file": "debian.img.gz.part0033",
+          "sha256": "04d7ee588ebe75e127474a5811e513c3c78331b69630b5608f0bf7d1c6729c4f",
+          "size": 16777216
+        },
+        {
+          "file": "debian.img.gz.part0034",
+          "sha256": "7f3022634277512ab02a55e82b546a29370c45f55f192abac8a5a8b7f692050f",
+          "size": 16777216
+        },
+        {
+          "file": "debian.img.gz.part0035",
+          "sha256": "e8019a0baebad9134197c036a1682dfc70c1e9b3236606105f5b93adee28f226",
+          "size": 5833787
+        }
+      ],
+      "sha256": "ec01f188c8b4fc203d5e616362f6519f24957c6b3c6b4cb4fe90fe38c194df8d",
+      "size": 593036347
+    },
+    "snapshot-lxqt.zst": {
+      "parts": [
+        {
+          "file": "snapshot-lxqt.zst.part0000",
+          "sha256": "4b0693a5bf192e80fc84e27033721e328118bbe2324efec53af5d59dd9ff14a8",
+          "size": 16777216
+        },
+        {
+          "file": "snapshot-lxqt.zst.part0001",
+          "sha256": "921d043256ae40104e575071aad2ff432b6f2ecb271491e88db9612ea88b5343",
+          "size": 16777216
+        },
+        {
+          "file": "snapshot-lxqt.zst.part0002",
+          "sha256": "1f2bc46bf02d93fc16f834ba8d1c7bfb91dcb379ac0951f99e2d6cdba34ae458",
+          "size": 16777216
+        },
+        {
+          "file": "snapshot-lxqt.zst.part0003",
+          "sha256": "50d62fb36a41935ef9a7ca92a048ffac2e761abbfb8f1a97b767702d2d9e6360",
+          "size": 16777216
+        },
+        {
+          "file": "snapshot-lxqt.zst.part0004",
+          "sha256": "a2cb5c7eea13d6461c0d7595d63c89e5d74e58626f4b1a84d74b832ec3064d23",
+          "size": 16389595
+        }
+      ],
+      "sha256": "22805e7095449e819a4bd79d8ff7d18702903700c1a5f9881b1baf3dcdd40088",
+      "size": 83498459
+    },
+    "snapshot.zst": {
+      "parts": [
+        {
+          "file": "snapshot.zst.part0000",
+          "sha256": "a0ec06d0277379efe8e600464832774993610993b30d10fbee112f575acabd01",
+          "size": 16777216
+        },
+        {
+          "file": "snapshot.zst.part0001",
+          "sha256": "29bb805807881ee001fb2d624a2a2e8d26c9158fdaf2d08530f2d8a87a57cd03",
+          "size": 16777216
+        },
+        {
+          "file": "snapshot.zst.part0002",
+          "sha256": "deb35418693eebfd5837cdef1cf41b660b742f78ba86bc501eeb4c0bab98f6ee",
+          "size": 16777216
+        },
+        {
+          "file": "snapshot.zst.part0003",
+          "sha256": "87a5c5e9ec62bfb152b4dca30c02ca2704e6a83874896efd2b31c34a0e771a5a",
+          "size": 16777216
+        },
+        {
+          "file": "snapshot.zst.part0004",
+          "sha256": "4da94fb44a2c5d6593c755bd8989f7c600e3495c4e542a325204a69535e9cdea",
+          "size": 9695643
+        }
+      ],
+      "sha256": "bc84d7301eba42bbce941a0712a2da91aac79c60e992c84c9157cc94dfee48ce",
+      "size": 76804507
+    }
+  },
+  "partSize": 16777216,
+  "version": "v2"
+}
